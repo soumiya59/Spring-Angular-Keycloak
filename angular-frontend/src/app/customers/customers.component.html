@@ -1,0 +1,11 @@
+<div *ngIf="customers">
+    <h2>Customers</h2>
+    <ul>
+        <li>Name: {{ customers.name }}</li>
+        <li>Email: {{ customers.email }}</li>
+        <li>Principal: {{ customers.principal }}</li>
+    </ul>
+</div>
+<div *ngIf="!customers">
+    <p>Loading...</p>
+</div>
